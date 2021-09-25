@@ -1,0 +1,16 @@
+# Algoritmi e strutture dati
+Questo progetto di GitHub è interamente dedicato ai vari **algoritmi** e **strutture dati** trattati nell'omonimo corso dell'**Università Del Sannio** tenuto nell'anno accademico **2020/2021**.
+
+Oltre ai vari **algoritmi e strutture dati** visti durante il corso, saranno aggiunti alcuni approfondimenti e **visualizzazioni**, create con la libreria di **JavaScript**, `P5JS`.
+
+---
+### Oganizzazione della wiki
+* `1.00` 	Pagina iniziale
+* `1.01`	Elenco lezioni
+* `1.02`	Algoritmi e strutture dati trattati
+* `2.01`	Lezione 1 :
+* `2.02`	Lezione 2 :
+* `2.03`	Lezione 3 :
+* `2.04`	Lezione 4 :
+* `2.05`	Lezione 5 :
+* `2.06`	Lezione 6 :
