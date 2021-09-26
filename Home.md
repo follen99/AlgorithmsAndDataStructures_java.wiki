@@ -8,9 +8,9 @@ Oltre ai vari **algoritmi e strutture dati** visti durante il corso, saranno agg
 * `1.00` 	Home
 * `1.01`	Elenco lezioni
 * `1.02`	Algoritmi e strutture dati trattati
-* `2.01`	Lezione 1 :
-* `2.02`	Lezione 2 :
-* `2.03`	Lezione 3 :
+* `2.01`	[Lezione 1](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.01-Lezione-1) :
+* `2.02`	[Lezione 2](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.02-Lezione-2:-Stacks,-Queues-e-Bags) :
+* `2.03`	[Lezione 3](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.03-Lezione-3) : Iterazione e Analisi degli algoritmi
 * `2.04`	Lezione 4 :
 * `2.05`	Lezione 5 :
 * `2.06`	Lezione 6 :
