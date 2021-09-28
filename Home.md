@@ -11,6 +11,7 @@ Oltre ai vari **algoritmi e strutture dati** visti durante il corso, saranno agg
 * `2.01`	[Lezione 1](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.01-Lezione-1) : Introduzione
 * `2.02`	[Lezione 2](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.02-Lezione-2:-Stacks,-Queues-e-Bags) : Stacks, Queues e Bags
 * `2.03`	[Lezione 3](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.03-Lezione-3:-Iterazione-e-Analisi-degli-algoritmi) : Iterazione e Analisi degli algoritmi
-* `2.04`	Lezione 4 :
-* `2.05`	Lezione 5 :
+* `2.04`	[Lezione 4](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.04-Lezione-4): Tilde notation e Binary Search
+* `2.05`	[Lezione 5](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.05-Lezione-5): Union-Find, Quick-Find, Quick-Union e Weigthed-Union
 * `2.06`	Lezione 6 :
+
