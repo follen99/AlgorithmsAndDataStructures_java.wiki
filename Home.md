@@ -37,9 +37,13 @@ Oltre ai vari **algoritmi e strutture dati** visti durante il corso, saranno agg
 
 ## 3.x : Pillole Strutture dati
 
-
+- [HashMap](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/3.01-HashMap)
+- [Arrays](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/3.02-Arrays)
+- [Linked List](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/3.03-Linked-List)
+- [Alberi Binari](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/3.04-Alberi-Binari)
 
 ## 4.x : Pillole Algoritmi di ordinamento
 
-
+- [Algoritmi di ordinamento a confronto](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/4.01-Algoritmi-di-Ordinamento)
+- [Merge Sort](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/4.02-Merge-Sort)
 
