@@ -35,3 +35,11 @@ Oltre ai vari **algoritmi e strutture dati** visti durante il corso, saranno agg
 * `2.19`   [Lezione 19](https://github.com/follen99/AlgorithmsAndDataStructures_java/wiki/2.19-Lezione-19): Grafi non direzionati, rappresentazione dei grafi, DFS e BFS, challanges
 * `2.20`   
 
+## 3.x : Pillole Strutture dati
+
+
+
+## 4.x : Pillole Algoritmi di ordinamento
+
+
+
